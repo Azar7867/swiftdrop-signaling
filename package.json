@@ -1,0 +1,20 @@
+{
+  "name": "swiftdrop",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.13.1",
+  "scripts": {
+    "dev": "pnpm --filter @swiftdrop/web dev",
+    "dev:signaling": "pnpm --filter @swiftdrop/signaling dev",
+    "build": "pnpm --filter @swiftdrop/web build",
+    "lint": "pnpm --filter @swiftdrop/web lint",
+    "typecheck": "pnpm -r typecheck",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
